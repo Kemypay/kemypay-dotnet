@@ -1,0 +1,38 @@
+name: Publish to NuGet
+
+# Publishes KemyPay and KemyPay.AspNetCore to nuget.org when a version tag (v*) is pushed.
+# Uses NuGet Trusted Publishing: no API key is stored anywhere.
+# Repository variable NUGET_USER = the nuget.org profile name that owns the trusted publishing policy.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: nuget
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Check that the tag matches the package version
+        run: |
+          VERSION=$(grep -oPm1 '(?<=<Version>)[^<]+' Directory.Build.props)
+          test "v$VERSION" = "$GITHUB_REF_NAME" || { echo "Tag $GITHUB_REF_NAME does not match version $VERSION"; exit 1; }
+      - name: Test
+        run: dotnet test -c Release
+      - name: Pack
+        run: dotnet pack -c Release -o out
+      - name: Log in to NuGet (Trusted Publishing)
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_USER }}
+      - name: Push
+        run: dotnet nuget push "out/*.nupkg" --api-key "${{ steps.login.outputs.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json --skip-duplicate
