@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>KemyPay</RootNamespace>
+    <PackageId>KemyPay</PackageId>
+    <Title>KemyPay</Title>
+    <Description>Official .NET library of the KemyPay API. Get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay: payment sessions, crypto payments, mobile money, verified webhooks. Docs: https://docs.kemypay.com. Support: hi@kemypay.com.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <IsPackable>true</IsPackable>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Text.Json" Version="8.0.6" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="KemyPay.Tests" />
+  </ItemGroup>
+</Project>

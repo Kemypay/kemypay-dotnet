@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C86445B9-6DF0-4583-8F46-BD756A67C830}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KemyPay", "src\KemyPay\KemyPay.csproj", "{D4C4EA37-0468-4ED3-867D-D549A4D29ADD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KemyPay.AspNetCore", "src\KemyPay.AspNetCore\KemyPay.AspNetCore.csproj", "{566C0EBF-88F4-4DAD-AC7E-002C9F452D88}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D42694E5-7A0F-4EC2-896E-41BC4008C6A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KemyPay.Tests", "tests\KemyPay.Tests\KemyPay.Tests.csproj", "{6D9CEC22-B58A-4296-83E4-84A125C9F8F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D4C4EA37-0468-4ED3-867D-D549A4D29ADD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4C4EA37-0468-4ED3-867D-D549A4D29ADD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4C4EA37-0468-4ED3-867D-D549A4D29ADD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4C4EA37-0468-4ED3-867D-D549A4D29ADD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{566C0EBF-88F4-4DAD-AC7E-002C9F452D88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{566C0EBF-88F4-4DAD-AC7E-002C9F452D88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{566C0EBF-88F4-4DAD-AC7E-002C9F452D88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{566C0EBF-88F4-4DAD-AC7E-002C9F452D88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D9CEC22-B58A-4296-83E4-84A125C9F8F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D9CEC22-B58A-4296-83E4-84A125C9F8F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D9CEC22-B58A-4296-83E4-84A125C9F8F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D9CEC22-B58A-4296-83E4-84A125C9F8F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D4C4EA37-0468-4ED3-867D-D549A4D29ADD} = {C86445B9-6DF0-4583-8F46-BD756A67C830}
+		{566C0EBF-88F4-4DAD-AC7E-002C9F452D88} = {C86445B9-6DF0-4583-8F46-BD756A67C830}
+		{6D9CEC22-B58A-4296-83E4-84A125C9F8F1} = {D42694E5-7A0F-4EC2-896E-41BC4008C6A9}
+	EndGlobalSection
+EndGlobal

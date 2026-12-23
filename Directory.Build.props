@@ -1,0 +1,20 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Version>0.1.0</Version>
+    <Authors>KemyPay Team</Authors>
+    <Company>Kemite Group, LLC</Company>
+    <Copyright>Copyright (c) 2026 Kemite Group, LLC</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://kemypay.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Kemypay/kemypay-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>kemypay;payments;crypto;stablecoin;usdt;usdc;mobile-money;checkout;webhooks</PackageTags>
+    <PackageReleaseNotes>See https://github.com/Kemypay/kemypay-dotnet/blob/main/CHANGELOG.md</PackageReleaseNotes>
+    <Deterministic>true</Deterministic>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+  </PropertyGroup>
+</Project>
